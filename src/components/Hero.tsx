@@ -6,14 +6,6 @@ const Hero = ({isDark,isLoaded}:{isDark:boolean,isLoaded:boolean}) => {
     <section id="hero" className="min-h-screen relative overflow-hidden">
       {/* Animated Background */}
       <div className="absolute inset-0">
-        <div
-          className={`absolute inset-0 ${
-            isDark
-              ? "bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950"
-              : "bg-gradient-to-br from-slate-50 via-white to-slate-100"
-          }`}
-        ></div>
-
         {/* Floating Elements */}
         <div className="absolute top-1/4 left-1/4 w-72 h-72 bg-gradient-to-r from-cyan-500/10 to-blue-500/10 rounded-full blur-3xl animate-pulse"></div>
         <div
@@ -163,10 +155,8 @@ const Hero = ({isDark,isLoaded}:{isDark:boolean,isLoaded:boolean}) => {
                 </div>
               </div>
 
-              {/* Unique Profile Section */}
               <div className="lg:col-span-5 relative">
                 <div className="relative w-full max-w-md mx-auto">
-                  {/* Main Profile Card */}
                   <div
                     className={`relative aspect-[3/4] rounded-3xl overflow-hidden ${
                       isDark
@@ -207,26 +197,7 @@ const Hero = ({isDark,isLoaded}:{isDark:boolean,isLoaded:boolean}) => {
                         </div>
                       </div>
                     </div>
-
-                    {/* Floating Stats */}
-                    <div className="absolute -top-4 -left-4 bg-gradient-to-r from-blue-500 to-cyan-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
-                      50+ Projects
-                    </div>
-
-                    <div className="absolute -bottom-4 -right-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
-                      25+ Clients
-                    </div>
                   </div>
-
-                  {/* Decorative Elements */}
-                  <div
-                    className="absolute -top-8 -right-8 w-16 h-16 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-full opacity-80 animate-bounce"
-                    style={{ animationDuration: "3s" }}
-                  ></div>
-                  <div
-                    className="absolute -bottom-8 -left-8 w-12 h-12 bg-gradient-to-br from-green-400 to-teal-500 rounded-full opacity-80 animate-bounce"
-                    style={{ animationDuration: "2s", animationDelay: "1s" }}
-                  ></div>
                 </div>
               </div>
             </div>
