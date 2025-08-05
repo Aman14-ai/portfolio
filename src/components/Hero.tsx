@@ -3,7 +3,7 @@ import React from "react";
 
 const Hero = ({isDark,isLoaded}:{isDark:boolean,isLoaded:boolean}) => {
   return (
-    <section id="hero" className="min-h-screen relative overflow-hidden">
+    <section id="hero" className=" min-h-screen relative overflow-hidden">
       {/* Animated Background */}
       <div className="absolute inset-0">
         {/* Floating Elements */}
@@ -44,20 +44,20 @@ const Hero = ({isDark,isLoaded}:{isDark:boolean,isLoaded:boolean}) => {
           >
             {/* Status Badge */}
             <div className="flex items-center space-x-3 mb-8">
-              <div className="flex items-center space-x-2 px-4 py-2 rounded-full bg-gradient-to-r from-green-500/20 to-emerald-500/20 border border-green-500/30">
-                <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
+              <div className=" items-center space-x-2 px-4 py-2 hidden lg:inline rounded-full bg-gradient-to-r from-green-500/20 to-emerald-500/20 border border-green-500/30">
+                <div className="w-2 h-2 hidden lg:inline bg-green-500 rounded-full animate-pulse"></div>
                 <span
-                  className={`text-sm font-medium ${
+                  className={`text-sm hidden lg:inline font-medium ${
                     isDark ? "text-green-400" : "text-green-600"
                   }`}
                 >
-                  Available for new projects
+                  Available for new projects 
                 </span>
               </div>
             </div>
 
             {/* Main Content */}
-            <div className="grid lg:grid-cols-12 gap-16 items-center">
+            <div className="grid lg:grid-cols-12 gap-16 items-center max-lg:mt-20">
               <div className="lg:col-span-7 space-y-8">
                 <div className="space-y-6">
                   <h1 className="text-6xl lg:text-8xl font-black leading-none">
