@@ -27,56 +27,7 @@ const Projects = ({ isDark }: { isDark: boolean }) => {
       featured: true,
       color: "from-blue-500 to-purple-600",
     },
-    {
-      id: 2,
-      title: "EcoSphere",
-      category: "GreenTech • IoT",
-      description:
-        "IoT-powered environmental monitoring system with real-time data analytics and sustainability tracking.",
-      longDescription:
-        "Developed a comprehensive environmental monitoring platform that collects data from IoT sensors, provides real-time analytics, and generates actionable insights for sustainability initiatives.",
-      technologies: [
-        "Next.js",
-        "IoT",
-        "Time Series DB",
-        "WebRTC",
-        "Chart.js",
-        "Firebase",
-      ],
-      image:
-        "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=600&fit=crop",
-      metrics: { sensors: "1000+", data: "10TB+", impact: "30% CO₂↓" },
-      status: "Beta",
-      github: "#",
-      live: "#",
-      featured: true,
-      color: "from-green-500 to-teal-600",
-    },
-    {
-      id: 3,
-      title: "CodeForge",
-      category: "Developer Tools • SaaS",
-      description:
-        "Advanced code collaboration platform with AI-powered code review and real-time pair programming.",
-      longDescription:
-        "Created a next-generation development platform featuring intelligent code analysis, automated testing, collaborative editing, and AI-assisted debugging tools.",
-      technologies: [
-        "Electron",
-        "WebAssembly",
-        "Monaco Editor",
-        "WebRTC",
-        "Redis",
-        "Docker",
-      ],
-      image:
-        "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=600&fit=crop",
-      metrics: { developers: "15K+", repos: "50K+", uptime: "99.98%" },
-      status: "Live",
-      github: "#",
-      live: "#",
-      featured: false,
-      color: "from-purple-500 to-pink-600",
-    },
+    
   ];
 
   return (
