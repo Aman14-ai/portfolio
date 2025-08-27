@@ -9,7 +9,7 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
 const Portfolio: React.FC = () => {
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(true);
   const [isLoaded, setIsLoaded] = useState(false);
   const [activeSection, setActiveSection] = useState("hero");
 

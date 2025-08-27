@@ -1,4 +1,4 @@
-import { ArrowRight, Download, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowRight, Code2, Download, Github, Linkedin } from "lucide-react";
 import Link from "next/link";
 import React from "react";
 
@@ -107,7 +107,12 @@ const Hero = ({ isDark, isLoaded }: { isDark: boolean; isLoaded: boolean }) => {
                     <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform" />
                   </button>
 
-                  <Link href="/resume.pdf" download={true} target="_blank" className="group">
+                  <Link
+                    href="/resume.pdf"
+                    download={true}
+                    target="_blank"
+                    className="group"
+                  >
                     <button
                       className={`px-6 py-3 sm:px-8 sm:py-4 rounded-full font-semibold border-2 transition-all duration-300 flex items-center space-x-2 hover:scale-105 ${
                         isDark
@@ -126,21 +131,22 @@ const Hero = ({ isDark, isLoaded }: { isDark: boolean; isLoaded: boolean }) => {
                   {[
                     {
                       icon: <Github className="w-5 h-5 sm:w-6 sm:h-6" />,
-                      href: "#",
+                      href: "https://github.com/Aman14-ai",
                       label: "GitHub",
                     },
                     {
                       icon: <Linkedin className="w-5 h-5 sm:w-6 sm:h-6" />,
-                      href: "#",
+                      href: "https://www.linkedin.com/in/aman-kumar-356075293/",
                       label: "LinkedIn",
                     },
                     {
-                      icon: <Mail className="w-5 h-5 sm:w-6 sm:h-6" />,
-                      href: "#",
+                      icon: <Code2 className="w-5 h-5 sm:w-6 sm:h-6" />,
+                      href: "https://leetcode.com/u/aman14-ai/",
                       label: "Email",
                     },
                   ].map((social, index) => (
                     <a
+                    target="_blank"
                       key={index}
                       href={social.href}
                       className={`p-2 sm:p-3 rounded-full transition-all duration-300 hover:scale-110 ${
@@ -177,15 +183,13 @@ const Hero = ({ isDark, isLoaded }: { isDark: boolean; isLoaded: boolean }) => {
                         }`}
                       >
                         <h3 className="text-lg sm:text-xl font-semibold">
-                          Senior Developer
+                          Full Stack Developer
                         </h3>
                         <p
                           className={`text-xs sm:text-sm ${
                             isDark ? "text-slate-400" : "text-slate-600"
                           }`}
-                        >
-                          4+ Years Experience
-                        </p>
+                        ></p>
                         <div className="flex items-center justify-center space-x-2 mt-2 sm:mt-4">
                           <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-green-500 rounded-full animate-pulse"></div>
                           <span

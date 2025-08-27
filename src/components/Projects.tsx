@@ -4,12 +4,12 @@ const Projects = ({ isDark }: { isDark: boolean }) => {
   const projects = [
     {
       id: 1,
-      title: "Neural Finance",
-      category: "FinTech • AI/ML",
+      title: "Drive Clone",
+      category: "Storage • FS",
       description:
-        "Revolutionary financial platform leveraging machine learning for predictive analytics and automated trading strategies.",
+        "A Google Drive clone app that lets users securely upload, store, organize, and share files in the cloud.It features real-time access, easy file management, and seamless collaboration just like Google Drive.",
       longDescription:
-        "Built a comprehensive trading platform with real-time market analysis, AI-powered investment recommendations, and automated portfolio management. Features advanced data visualization, risk assessment algorithms, and seamless integration with multiple financial APIs.",
+        "A Google Drive Clone App that allows users to securely upload, store, and manage their files in the cloud with ease.It supports features like folder organization, file preview, and seamless sharing with others.Users can access their documents anytime, anywhere, ensuring real-time availability and reliability.The app also provides collaborative tools, enabling multiple users to work on shared files efficiently.With a clean and intuitive interface, it delivers a smooth user experience similar to Google Drive.Built with scalability and performance in mind, it ensures safe, fast, and hassle-free file management.",
       technologies: [
         "React",
         "Python",
@@ -19,11 +19,11 @@ const Projects = ({ isDark }: { isDark: boolean }) => {
         "PostgreSQL",
       ],
       image:
-        "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=600&fit=crop",
-      metrics: { users: "25K+", volume: "$50M+", accuracy: "94.3%" },
+        "/google-drive.png",
+      metrics: { users: "", volume: "", accuracy: "94.3%" },
       status: "Live",
-      github: "#",
-      live: "#",
+      github: "https://github.com/Aman14-ai/google-drive-clone",
+      live: "https://google-drive-clone-nine-dun.vercel.app/",
       featured: true,
       color: "from-blue-500 to-purple-600",
     },

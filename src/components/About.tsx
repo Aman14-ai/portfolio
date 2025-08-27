@@ -47,9 +47,9 @@ const About = ({isDark}: {isDark: boolean}) => {
             {/* Achievement Stats - Stack on mobile */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 pt-6 sm:pt-8">
               {[
-                { number: "50+", label: "Projects" },
-                { number: "4+", label: "Years Exp" },
-                { number: "25+", label: "Clients" },
+                { number: "32+", label: "Projects" },
+                { number: "2+", label: "Years Exp" },
+                { number: "150+", label: "DSA Problems" },
               ].map((stat, index) => (
                 <div key={index} className="text-center p-3 sm:p-0">
                   <div
@@ -89,26 +89,26 @@ const About = ({isDark}: {isDark: boolean}) => {
               {[
                 {
                   year: "2024",
-                  title: "Senior Full Stack Dev",
-                  company: "TechCorp Solutions",
+                  title: " Full Stack Dev",
+                  company: "Learn",
                   status: "current",
                 },
                 {
                   year: "2022",
-                  title: "Full Stack Developer",
-                  company: "Digital Innovations",
+                  title: "Backend",
+                  company: "Learn",
                   status: "past",
                 },
                 {
                   year: "2021",
                   title: "Frontend Developer",
-                  company: "StartupXYZ",
+                  company: "Learn",
                   status: "past",
                 },
                 {
                   year: "2020",
                   title: "Junior Developer",
-                  company: "CodeCraft",
+                  company: "Learn",
                   status: "past",
                 },
               ].map((item, index) => (

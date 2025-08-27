@@ -21,7 +21,7 @@ const Skills = ({ isDark }: { isDark: boolean }) => {
     {
       name: "Backend Architecture",
       description: "Scalable server-side solutions",
-      technologies: ["Node.js", "Python", "GraphQL", "Microservices"],
+      technologies: ["Node.js", "Python", "GraphQL"],
       icon: <Server className="w-6 h-6" />,
       gradient: "from-emerald-400 via-teal-500 to-green-600",
       level: 90,
@@ -29,7 +29,7 @@ const Skills = ({ isDark }: { isDark: boolean }) => {
     {
       name: "Database Engineering",
       description: "Optimized data management",
-      technologies: ["PostgreSQL", "MongoDB", "Redis", "Elasticsearch"],
+      technologies: ["PostgreSQL", "MongoDB", "Neon"],
       icon: <Database className="w-6 h-6" />,
       gradient: "from-purple-400 via-violet-500 to-indigo-600",
       level: 88,
@@ -51,9 +51,9 @@ const Skills = ({ isDark }: { isDark: boolean }) => {
       level: 82,
     },
     {
-      name: "Cloud Infrastructure",
-      description: "Distributed system architecture",
-      technologies: ["AWS", "Docker", "Kubernetes", "Terraform"],
+      name: "Machine Learning",
+      description: "Data-driven insights",
+      technologies: ["TensorFlow", "PyTorch", "Keras", "OpenCV"],
       icon: <Globe className="w-6 h-6" />,
       gradient: "from-indigo-400 via-blue-500 to-cyan-600",
       level: 87,
